@@ -68,12 +68,12 @@ This page contains solutions to common issues and errors, try to find your probl
 </details>
 
 <details>
-  <summary>How do i update Auto-GPT using Docker?</summary>
+  <summary>How do I update Auto-GPT using Docker?</summary>
   Use the command: "docker pull significantgravitas/auto-gpt:latest" in your container.
 </details>
 
 <details>
-  <summary>How do i update Auto-GPT using Git?</summary>
+  <summary>How do I update Auto-GPT using Git?</summary>
   Use the command: "git pull origin master" in the main Auto-GPT folder.
 </details>
 
