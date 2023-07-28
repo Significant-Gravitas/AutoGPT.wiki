@@ -8,11 +8,11 @@ This page contains solutions to common issues and errors, try to find your probl
 
 <details>
   <summary>Where does Auto-GPT save the files it creates?</summary>
-  If you have not changed anything to the workspace variables, Auto-GPT saves its files to:<br><b>linux</b> : ..\Auto-GPT\autogpt\auto_gpt_workspace<br><b>windows</b> : ..\Auto-GPT\autogpt\auto_gpt_workspace<br><b>Mac</b> : ..\Auto-GPT\autogpt\auto_gpt_workspace
+  If you have not changed anything to the workspace variables, Auto-GPT saves its files to:<br><b>linux</b> : ..\Auto-GPT\auto_gpt_workspace<br><b>windows</b> : ..\Auto-GPT\auto_gpt_workspace<br><b>Mac</b> : ..\Auto-GPT\auto_gpt_workspace
 </details>
 
 <details>
-  <summary>How do i start Auto-GPT?</summary>
+  <summary>How do I start Auto-GPT?</summary>
   A full description for this is given in the <a href="https://docs.agpt.co/setup/"><b>docs</b></a>
 </details>
 
