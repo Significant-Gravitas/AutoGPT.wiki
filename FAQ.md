@@ -22,7 +22,7 @@ This page contains solutions to common issues and errors, try to find your probl
 </details>
 
 <details>
-  <summary>I want to setup Auto-GPT, but i cannot find the dependencies</summary>
+  <summary>I want to setup Auto-GPT, but I cannot find the dependencies</summary>
   In the Auto-GPT main folder run the following command:<br>"pip install -r requirements.txt".
 </details>
 
