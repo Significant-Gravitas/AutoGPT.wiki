@@ -33,11 +33,9 @@ Catalysts are those keen to involve with the project in general (beyond a specif
 * **[Maintainer](https://github.com/Significant-Gravitas/Nexus/wiki/Maintaining)**  
 Maintainers are concerned with the upkeep of the project: they are in charge of evolving the overall architecture of the project, guard the project scope, and gate-keep the codebase. As a part of this role, they provide final feedback on pull requests and merge those that are up to standards and in line with the project.
 
-If you're interested to operate as maintainer Elon says it best:
+If you're interested to operate as maintainer this quote says it best:
 
-> A super hardcore work ethic, talent for building things, common sense & trustworthiness are required, the rest we can train.  
-> [Elon Musk](https://twitter.com/elonmusk/status/1224625719659110400?s=20)
-
+> A super hardcore work ethic, talent for building things, common sense & trustworthiness are required, the rest we can train. 
 
 ## Operations
 A number of Maintainers and Lead Catalysts also work on the way we organize ourselves with roles, departments, workflows and information streams.
