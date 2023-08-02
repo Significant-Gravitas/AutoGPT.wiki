@@ -18,7 +18,7 @@ This page contains solutions to common issues and errors, try to find your probl
 
 <details>
   <summary>I have a paid chatGPT account, why does my Auto-GPT not work?</summary>
-  A paid openAI chatGPT account is not the same as an openAI API account. Go to <a href="platform.openai.com"><b>OpenAI Platform</b></a> and make sure you have a valid billing method set. You will likely also want to join the gpt 4 waitlist which can be done <a href="https://openai.com/waitlist/gpt-4-api"><b>here</b></a>
+  A paid openAI chatGPT account is not the same as an openAI API account. Go to <a href="https://platform.openai.com/"><b>OpenAI Platform</b></a> and make sure you have a valid billing method set</a>
 </details>
 
 <details>
@@ -103,8 +103,7 @@ This page contains solutions to common issues and errors, try to find your probl
 
 <details>
   <summary>ImportError DLL load failed while importing:</summary>
-  Make sure you have the latest <a href="https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc- 
- redist?view=msvc-170#visual-studio-2015-2017-2019-and-2022">Microsoft Visual C++ Redistributable</a> 
+  Make sure you have the latest <a href="https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170">Microsoft Visual C++ Redistributable</a> 
   installed.
 </details>
 
