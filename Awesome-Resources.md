@@ -1,3 +1,5 @@
+
+**NOTICE**: This wiki page will not be maintained, please refer to this repo → [awesome-autonomous-gpt](https://github.com/ScarletPan/awesome-autonomous-gpt)
 ## Table of Contents
 
 - [Introduction](#introduction)
