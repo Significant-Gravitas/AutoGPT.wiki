@@ -17,18 +17,18 @@ We expect any contributor to adhere to our [Code of Conduct](https://docs.agpt.c
 
 
 ## Lots of ways to contribute 🚀
-1. [Managing issues and PRs 🕵🏼](#managing-issues-and-prs-🕵🏼)
+1. [Managing issues and PRs 🕵🏼](#managing-issues-and-prs-)
    - [Level 1: no permissions needed](#level-1-no-permissions-needed)
-   - [Level 2: Catalyst 🦸🏼](#level-2-catalyst-🦸🏼)
-2. [Community Support 🧑🏼‍🚒](#community-support-🧑🏼‍🚒)
-3. [Contributing Code 🧑🏼‍💻](#contributing-code-🧑🏼‍💻)
+   - [Level 2: Catalyst 🦸🏼](#level-2-catalyst-)
+2. [Community Support 🧑🏼‍🚒](#community-support-)
+3. [Contributing Code 🧑🏼‍💻](#contributing-code-)
    - [House rules](#house-rules)
    - [Pre-development Checklist for non-small changes](#pre-development-checklist-for-non-small-changes)
    - [Code guidelines](#code-guidelines)
    - [Prompts, Performance & Benchmarking](#prompts-performance--benchmarking)
-4. [Contributing Documentation 📖](#contributing-documentation-📖)
-5. [Creating benchmarking challenges 📊](#creating-benchmarking-challenges-📊)
-6. [Other ways to contribute 🫱🏼‍🫲🏼](#other-ways-to-contribute-🫱🏼‍🫲🏼)
+4. [Contributing Documentation 📖](#contributing-documentation-)
+5. [Creating benchmarking challenges 📊](#creating-benchmarking-challenges-)
+6. [Other ways to contribute 🫱🏼‍🫲🏼](#other-ways-to-contribute-)
    - [Hunting & Reporting Bugs](#hunting--reporting-bugs)
    - [Suggesting Enhancements](#suggesting-enhancements)
 
