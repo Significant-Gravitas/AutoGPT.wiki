@@ -8,7 +8,6 @@
 
 #### Research & Development
 * [🎁 Contributing to Auto-GPT](Contributing)
-  * [💫 Architecting](Architecting)
   * [🔌 Plugins](Plugins)
   * [🧩 Challenges](Challenges)
   * [🛠️ Testing](Testing)
