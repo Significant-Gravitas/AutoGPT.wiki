@@ -1,205 +1,188 @@
-## STOP PRESS
-We're re-architecting. [HERE](https://github.com/Significant-Gravitas/Nexus/wiki/Architecting)
+Welcome to the Auto-GPT project(s)! We appreciate your interest in contributing.
+This guide is intended to help (aspiring) contributors find their way, and to increase
+the net value of individual contributions.
 
-**^ READ THIS FIRST!**
+## Before you start
+Contributing to Auto-GPT is not just about writing code. We value and appreciate help in various areas. Here are some ways you can contribute:
 
-NOTE: We're in the process of moving content from the repo's CONTRIBUTING.md to here! To request a change to this doc, ask a maintainer on discord (@Maintainer will do it).
+* **Documentation**: Writing and maintaining user & developer documentation is crucial for the usability and accessibility of our projects.
+* **Issue Management**: Filtering, improving, and prioritizing issues and pull requests helps us maintain focus on important tasks.
+* **Community Support**: Helping out fellow community members fosters a positive and collaborative environment.
+* **Research**: Researching new technologies and architectures, and figuring out how to leverage them in our projects keeps us innovative and competitive.
 
-## 🎁 Contributing
-
-😣 Larry is filing an issue. Larry is too lazy to read the [Documentation](https://docs.agpt.co/). Larry is also too lazy to check for duplicates. Larry is even too lazy to talk in the Discord. Larry isn't supplying useful information in his issue. He hasn't even filled out the PR description. It's all rather a mess. Larry's issue will be closed.
-
-😖 Curly is making a Pull Request. He's making a minor code-change and adding some punctuation in the doc. If he's honest with himself he wants to boost his GitHub stats to show he's contributed to Auto-GPT. He's not taking on a difficult task, and his code is not bringing significant value. A Triager has to preprocess his PR, then a maintainer has to put it on the [Project Kanban](https://github.com/orgs/Significant-Gravitas/projects/1). Then it has to be reviewed by two maintainers before being merged. A core-dev could do this work in half the time it takes to process, so Curly is actually CREATING work for the coredev team. Curly's PR will be rejected.
-
-😫 Moe is also making a Pull Request. This one's big. Moe is proud of it. But he hasn't bothered to look at the roadmap or even discuss with a maintainer/catalyst on the Discord what he's planning. He didn't create a draft PR with a statement of purpose. He just dived in. Alas the core team are going in a different direction. Moe's PR won't be making it in.
-
-Don't be a stooge, read the [Documentation](https://docs.agpt.co/).
-
-🦎 Bill the Lizard, on the other hand, has got it right:
-- He's quietly figured out how the code works
-- He's spotted a problem. It's quite a lot of work even for Bill, who is a senior software engineer. So that's likely to take a load off of the shoulders of the core-team.
-- A quick search of issues / PRs suggests nobody's on it
-- He has created a Draft-PR on GitHub and filled in the description
-    - He's filled in the description
-    - Clean summary of the problem he is addressing
-    - Clean summary of how he is going to solve it
-    - links to related resources
-    - and he has put his DiscordId in too
-- He's jumped on the Discord, and floated his proposal in the right channel (#dev-chat)
-    - A maintainer has picked up and greenlighted his PR
-    - Eddie the Eagle (also a quality contributor) had the same idea, but (while searching) sees Bill's draftPR and joins forces
-- Bill writes code:
-    - He uses ChatGPT/GPT4 sometimes to make sure he is using best practices
-    - Eddie helps out by making PRs against Bill's PR, which Bill reviews and merges in
-    - Bill and Eddie run the tests on the PR, so that they know it's going to pass the CI
-    - They are careful to only focus on modifying relevant code
-        They see plenty of unrelated code that can be tidied up, but they are keeping this PR focused
-    - Wonderful, it is working!
-- Bill removes the DRAFT status of his PR, hops on the Discord and sends a message in #pull-requests to say _"Chekkit y'all!"_
-    - Actually he notices _Pwuts_ is livestreaming, so hops in and they do a live review/merge.
-- Bill's fix is now in master.
-    - There is jubilance and great celebration throughout the realm.
-    - Bill is offered a Contributors badge, as he nailed it.
-
-- Later Eddie eats Bill, because he is hungry and an Eagle is higher in the foodchain than a Lizard.
-
-This is sad for us as Bill is exactly the kind of energy we need. We are looking for contributors like Bill.
-
-🦅
-
-DISCLAIMER: No lizards were harmed in the development of Auto-GPT. The tale is apocryphal. We do have a coredev named Bill, but he is not (as far as we can tell) a lizard.
-
-> 🎖️ This is how to get the **CONTRIBUTOR** badge in Discord -- our mergers are on the lookout for contributions that demonstrate a high level of engineering capability. If you put your Discord name in your PR we'll be able to contact you. 
-
-
-## Succinct notes for contributors on how to contribute (github, discord):
-
-- First check it's wanted/useful
-- Discord
-- File an issue / discussion / get approval
-- Create empty draft PR and get it on the kanban
-- Work on it, Discord is there
-- Take it OFF draft to say "ready for review"
-- Mention it in #pull-requests on Discord, this shows others that your PR is ready. Your PR can be discussed 
- and others can help you fast-track your PR. ALSO Pwuts is livestreaming each day, he may merge it live for you
-
-
-
-
-> NOTE: Below is the (as of 4 May 2023) CONTRIBUTING.md document. CONTRIBUTING.md's contents are being replaced with a hyperlink to **this page**. This is because this page acts as a single source of truth and a livedoc. 
-
-
-## Contributing to Auto-GPT
-
-First of all, thank you for considering contributing to our project! We appreciate your time and effort, and we value any contribution, whether it's reporting a bug, suggesting a new feature, or submitting a pull request.
-
-This document provides guidelines and best practices to help you contribute effectively.
+While code contributions are what drive the project forward most immediately, the above items are equally important to ensure long-term viability and user/developer adoption. We appreciate your efforts in any of these areas!
 
 ### Code of Conduct
+We expect any contributor to adhere to our [Code of Conduct](https://docs.agpt.co/code-of-conduct/). This way, we maintain a respectful and productive environment. Please familiarize yourself with the CoC if you're unsure what is considered appropriate behavior.
 
-By participating in this project, you agree to abide by our [Code of Conduct]. Please read it to understand the expectations we have for everyone who contributes to this project.
 
-[Code of Conduct]: https://docs.agpt.co/code-of-conduct/
+## Lots of ways to contribute 🚀
+1. [Managing issues and PRs 🕵🏼](#managing-issues-and-prs-🕵🏼)
+   - [Level 1: no permissions needed](#level-1-no-permissions-needed)
+   - [Level 2: Catalyst 🦸🏼](#level-2-catalyst-🦸🏼)
+2. [Community Support 🧑🏼‍🚒](#community-support-🧑🏼‍🚒)
+3. [Contributing Code 🧑🏼‍💻](#contributing-code-🧑🏼‍💻)
+   - [House rules](#house-rules)
+   - [Pre-development Checklist for non-small changes](#pre-development-checklist-for-non-small-changes)
+   - [Code guidelines](#code-guidelines)
+   - [Prompts, Performance & Benchmarking](#prompts-performance--benchmarking)
+4. [Contributing Documentation 📖](#contributing-documentation-📖)
+5. [Creating benchmarking challenges 📊](#creating-benchmarking-challenges-📊)
+6. [Other ways to contribute 🫱🏼‍🫲🏼](#other-ways-to-contribute-🫱🏼‍🫲🏼)
+   - [Hunting & Reporting Bugs](#hunting--reporting-bugs)
+   - [Suggesting Enhancements](#suggesting-enhancements)
 
-### 📢 A Quick Word
-Right now we will not be accepting any Contributions that add non-essential commands to Auto-GPT.
 
-However, you absolutely can still add these commands to Auto-GPT in the form of plugins.
-Please check out this [template](https://github.com/Significant-Gravitas/Auto-GPT-Plugin-Template).
+## Managing issues and PRs 🕵🏼
+You can help us a lot to manage our workload for processing contributions by filtering, improving, and prioritizing issues and pull requests. At scale, this is the most time-consuming part of work on OSS projects.
 
-### Getting Started
+*The better contributions are organized, the greater their value.*
 
-1. Fork the repository and clone your fork.
-2. Create a new branch for your changes (use a descriptive name, such as __fix-bug-123__ or __add-new-feature__).
-3. Make your changes in the new branch.
-4. Test your changes thoroughly.
-5. Commit and push your changes to your fork.
-6. Create a pull request following the guidelines in the [Submitting Pull Requests](#submitting-pull-requests) section.
+### Level 1: no permissions needed
+You can already do a lot without having any extra permissions:
+* **Upvote** important issues and PRs
+* **Downvote** duplicate or low-quality issues and bad PRs
 
-## How to Contribute
+* **Review PRs,** checking them for code quality and usefulness
+* **Help issue/PR authors** to ensure their contribution has all the necessary information
+* **Find PRs that have the same goal,** and advise the authors to work together or review each others work
 
-### Reporting Bugs
+* **Flag high-value PRs** that can easily be merged or integrated to a Maintainer
+* **Compile a list of important issues and/or PRs,** and work with a Catalyst/Maintainer to prioritize them
+* **Compile a list of duplicate or related issues,** and work with a Catalyst/Maintainer to clean them up or consolidate them
 
-If you find a bug in the project, please create an issue on GitHub with the following information:
+* **Test PRs** that are labeled as [`needs manual testing`](https://github.com/Significant-Gravitas/Auto-GPT/pulls?q=is%3Apr+is%3Aopen+sort%3Areactions-%2B1-desc+label%3A%22needs+manual+testing%22)
 
-- A clear, descriptive title for the issue.
-- A description of the problem, including steps to reproduce the issue.
-- Any relevant logs, screenshots, or other supporting information.
+**If you contribute significantly at this level, we'd love to make you a Catalyst! 🚀
+To be considered, DM a Maintainer a list of 20 links to contributions of yours.**
 
-### Suggesting Enhancements
+### Level 2: Catalyst 🦸🏼
+As a Catalyst, you can label and/or close issues and pull requests. We really appreciate
+it if you help us out with this. It makes sense to combine this with a
+_Community Support Lite_ kind of role, as you'll have a good view of existing issues.
 
-If you have an idea for a new feature or improvement, please create an issue on GitHub with the following information:
+For further info on how to _Catalyze_, see the [Catalyst guide](./Catalyzing.md).
 
-- A clear, descriptive title for the issue.
-- A detailed description of the proposed enhancement, including any benefits and potential drawbacks.
-- Any relevant examples, mockups, or supporting information.
 
-### Submitting Pull Requests
+## Community Support 🧑🏼‍🚒
+Become an active member of our community by helping out fellow community members! This can involve answering questions, providing guidance, or sharing your expertise and insights. Your support helps foster a positive and collaborative environment. 💖
 
-When submitting a pull request, please ensure that your changes meet the following criteria:
+People will ask for help in various places:
+- The [Auto-GPT Discord guild](https://discord.gg/autogpt)
+- [GitHub Discussions](https://github.com/Significant-Gravitas/Auto-GPT/discussions)
+- [/r/AutoGPT](https://www.reddit.com/r/AutoGPT/)
 
-- Your pull request should be atomic and focus on a single change.
-- Your pull request should include tests for your change. We automatically enforce this with [CodeCov](https://docs.codecov.com/docs/commit-status)
-- You should have thoroughly tested your changes with multiple different prompts.
-- You should have considered potential risks and mitigations for your changes.
-- You should have documented your changes clearly and comprehensively.
-- You should not include any unrelated or "extra" small tweaks or changes.
+**If you are very active and helpful, you will be noticed by our support crew, and they
+can give you an official Support badge! 🚀**
 
-## Style Guidelines
 
-### Code Formatting
+## Contributing Code 🧑🏼‍💻
+If you're ready to contribute code, do what you do best! Meanwhile, also make sure to adhere to our code guidelines and thoroughly test your changes before submitting them for review.
 
-We use the __black__ and __isort__ code formatters to maintain a consistent coding style across the project. Please ensure that your code is formatted properly before submitting a pull request.
+### House rules
+1. Maintainers have limited time. Please be considerate of this.
+    * Do not ask them for programming help. They are busy enough debugging their own code. ;-)
+    * Please don't make more non-trivial changes than needed. This makes PRs harder to review.
+2. Pull requests must have a description stating *what* they change and *why*, or they will not be looked at.
+3. Big, complicated, or architectural changes should be checked with a Maintainer *first*. Just ping them with your idea in the [dev channel], or make sure it is in line with a roadmapped issue or proposal.
+4. If you are working on a PR related to a GitHub issue, _please state so!_ to protect yourself and others from doing duplicate work.
 
-To format your code, run the following commands in the project's root directory:
+[dev channel]: https://discord.com/channels/1092243196446249134/1095817829405704305
 
-```bash
-python -m black .
-python -m isort .
-```
+### Pre-development Checklist for non-small changes
+- [ ] Find the GitHub issue you want to address
+  - [ ] If none exists, create an issue or draft PR and ask a Maintainer for a check
+- [ ] Check for related, similar, or duplicate pull requests
+- [ ] Create a draft pull request
+  - [ ] Complete the PR template for the description
+  - [ ] Link any GitHub issue(s) that are resolved by your PR
 
-Or if you have these tools installed globally:
+### Code guidelines
+
+#### Formatting
+We maintain a consistent coding style using `black` and `isort`. Before submitting code changes, format your code by running:
+
 ```bash
 black .
 isort .
 ```
 
-### Pre-Commit Hooks
+Set up pre-commit hooks to automate code formatting and checks before each commit:
 
-We use pre-commit hooks to ensure that code formatting and other checks are performed automatically before each commit. To set up pre-commit hooks for this project, follow these steps:
+1. Install the `pre-commit` package with `pip install --user pre-commit`.
+2. Run `pre-commit install` in the project's root directory.
 
-Install the pre-commit package using pip:
-```bash
-pip install pre-commit
-```
+> ⚠️ Formatting changes based on personal preference aren't always appreciated, so try to refrain from that.
 
-Run the following command in the project's root directory to install the pre-commit hooks:
-```bash
-pre-commit install
-```
+#### Test coverage
+If you are adding new functionality, make sure it is covered by tests &ndash; preferably
+integration tests.
+When writing new tests, do this using `pytest` rather than `unittest`-style.
+For instructions on running tests, see [Running tests](https://docs.agpt.co/testing/).
 
-Now, the pre-commit hooks will run automatically before each commit, checking your code formatting and other requirements.
+For tests involving calls to the OpenAI API, we use `VCRpy` to cache requests and responses in cassettes. When modifying prompts, update the cassettes accordingly.
 
-If you encounter any issues or have questions, feel free to reach out to the maintainers or open a new issue on GitHub. We're here to help and appreciate your efforts to contribute to the project.
+- No prompt change: No API tokens are consumed.
+- Prompt change without a matching cached request: Add an API key to `.env`, and the tests will make a real API call.
 
-Happy coding, and once again, thank you for your contributions!
+In our CI pipeline, Pytest uses cassettes, and an API key is only available for CI runs
+on branches in the main repo.
+<!-- TODO: fix CI with prompt changes for forks -->
 
-Maintainers will look at PR that have no merge conflicts when deciding what to add to the project. Make sure your PR shows up here:
-https://github.com/Significant-Gravitas/Auto-GPT/pulls?q=is%3Apr+is%3Aopen+-label%3Aconflicts
+#### Refactoring
+Refactoring is not a problem, as long as it stays within the scope of the changes that form the core of your PR.
 
-## Testing your changes
+### Prompts, Performance & Benchmarking
+There are no silver bullets or absolute optima when it comes to prompt engineering.
+LLMs are like black boxes, and will remain as such for the foreseeable future.
 
-If you add or change code, make sure the updated code is covered by tests.
-To increase coverage if necessary, [write tests using pytest].
+Some advice:
+* Check out OpenAI's [GPT best practices] guide
+* Use `agbenchmark` to evaluate the performance impact of your changes
 
-For more info on running tests, please refer to ["Running tests"](https://docs.agpt.co/testing/).
+When your changes result in a prompting change, you must run the benchmark with `agbenchmark start --maintain` to make sure your changes don't regress Auto-GPT's performance in any measurable way.
 
-[write tests using pytest]: https://realpython.com/pytest-python-testing/
-
-### API-dependent tests
-
-To run tests that involve making calls to the OpenAI API, we use VCRpy. It caches known
-requests and matching responses in so-called *cassettes*, allowing us to run the tests
-in CI without needing actual API access.
-
-When changes cause a test prompt to be generated differently, it will likely miss the
-cache and make a request to the API, updating the cassette with the new request+response.
-*Be sure to include the updated cassette in your PR!*
-
-When you run Pytest locally:
-
-- If no prompt change: you will not consume API tokens because there are no new OpenAI calls required.
-- If the prompt changes in a way that the cassettes are not reusable:
-    - If no API key, the test fails. It requires a new cassette. So, add an API key to .env.
-    - If the API key is present, the tests will make a real call to OpenAI.
-        - If the test ends up being successful, your prompt changes didn't introduce regressions. This is good. Commit your cassettes to your PR.
-        - If the test is unsuccessful:
-            - Either: Your change made Auto-GPT less capable, in that case, you have to change your code.
-            - Or: The test might be poorly written. In that case, you can make suggestions to change the test.
-
-In our CI pipeline, Pytest will use the cassettes and not call paid API providers, so we need your help to record the replays that you break.
+[GPT best practices]: https://platform.openai.com/docs/guides/gpt-best-practices
 
 
-### Community Challenges
-Challenges are goals we need Auto-GPT to achieve.
-For more information: https://docs-git-fork-merwanehamadi-featury-put-challen-20d77a-auto-gpt.vercel.app/challenges/introduction/
+## Contributing documentation 📖
+We have documentation in various places:
+- User docs and basic developer docs at [docs.agpt.co](https://docs.agpt.co)
+- Internal & contributor docs in our [Nexus (knowledge base)](https://github.com/Significant-Gravitas/Nexus/wiki)
+- README.md and CONTRIBUTING.md in the [Auto-GPT repo](https://github.com/Significant-Gravitas/Auto-GPT)
+
+These docs should all work together to guide anyone interested in using or contributing to Auto-GPT. Writing good docs and maintaining them isn't easy though, and it is often forgotten when building new features, so heroes who want to contribute to our docs are very welcome! You can:
+- **Edit documentation**: Review and enhance existing documentation for clarity and accuracy.
+- **Create new docs**: If you identify gaps or missing information, consider adding new documentation to address these areas.
+
+
+## Creating benchmarking challenges 📊
+There are two reasons to add interesting new challenges to the benchmark:
+* If Auto-GPT can't do it yet, that gives us something to work towards
+* If Auto-GPT can already do it, it may increase our ranking w.r.t. competitors
+
+Feel free to pitch your idea in the [#benchmarks] channel, or if you feel confident, submit a PR to the [Auto-GPT-Benchmarks repo] directly!
+
+[#benchmarks]: https://discord.com/channels/1092243196446249134/1097875855214137374
+[Auto-GPT-Benchmarks repo]: https://github.com/Significant-Gravitas/Auto-GPT-Benchmarks
+
+
+## Other Ways to Contribute 🫱🏼‍🫲🏼
+There are many other ways to contribute to our project. Consider reporting bugs, suggesting enhancements, or just engaging with our community. Every contribution, no matter how small, helps us improve Auto-GPT. :-)
+
+### Hunting & Reporting Bugs
+If you encounter a bug in the project, you can contribute by reporting it. Here's how:
+
+1. **Avoid duplicates**: Search for an existing GitHub issue that describes the same problem or idea.
+2. **GitHub Issue**: If no such issue exists yet, create one with a clear description and title.
+3. **Problem Description**: Provide a step-by-step description of how to reproduce the bug.
+4. **Supporting Information**: Include relevant logs, screenshots, or additional details that can help in debugging.
+
+### Suggesting Enhancements
+If you have ideas for new features or improvements, you can contribute by suggesting enhancements:
+
+1. **Check the project board**: Make sure your idea is not on the [project board] yet.
+2. **Ask**: Pitch your idea in the [dev channel] to make sure there is no immediate issue with it.
+3. **GitHub Issue**: Open a GitHub issue with a clear and descriptive feature request title.
+4. **Detailed Description**: Provide a comprehensive description of the proposed enhancement, including its benefits and potential drawbacks.
+5. **Examples and Mockups**: If applicable, offer examples or mockups to illustrate your idea.
