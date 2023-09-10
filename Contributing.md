@@ -6,15 +6,21 @@ the net value of individual contributions.
 Contributing to Auto-GPT is not just about writing code. We value and appreciate help in various areas. Here are some ways you can contribute:
 
 * **Documentation**: Writing and maintaining user & developer documentation is crucial for the usability and accessibility of our projects.
+* **Research**: Researching new technologies and architectures, and figuring out how to leverage them in our projects keeps us innovative and competitive.
 * **Issue Management**: Filtering, improving, and prioritizing issues and pull requests helps us maintain focus on important tasks.
 * **Community Support**: Helping out fellow community members fosters a positive and collaborative environment.
-* **Research**: Researching new technologies and architectures, and figuring out how to leverage them in our projects keeps us innovative and competitive.
 
 While code contributions are what drive the project forward most immediately, the above items are equally important to ensure long-term viability and user/developer adoption. We appreciate your efforts in any of these areas!
 
 ### Code of Conduct
 We expect any contributor to adhere to our [Code of Conduct](https://docs.agpt.co/code-of-conduct/). This way, we maintain a respectful and productive environment. Please familiarize yourself with the CoC if you're unsure what is considered appropriate behavior.
 
+### Quick Links
+* [📜 Auto-GPT Roadmap](https://github.com/orgs/Significant-Gravitas/projects/2)
+* [🧮 Auto-GPT Project Board](https://github.com/orgs/Significant-Gravitas/projects/1)
+* [🤖 Auto-GPT dev channel on Discord][dev channel]
+
+[dev channel]: https://discord.com/channels/1092243196446249134/1095817829405704305
 
 ## Lots of ways to contribute 🚀
 1. [Managing issues and PRs 🕵🏼](#managing-issues-and-prs-)
@@ -84,7 +90,8 @@ If you're ready to contribute code, do what you do best! Meanwhile, also make su
     * Do not ask them for programming help. They are busy enough debugging their own code. ;-)
     * Please don't make more non-trivial changes than needed. This makes PRs harder to review.
 2. Pull requests must have a description stating *what* they change and *why*, or they will not be looked at.
-3. Big, complicated, or architectural changes should be checked with a Maintainer *first*. Just ping them with your idea in the [dev channel], or make sure it is in line with a roadmapped issue or proposal.
+3. Big, complicated, or architectural changes should be checked with a Maintainer *first*. Just ping them with your idea in the [dev channel], or make sure it is in line with a roadmapped/approved issue or proposal.
+   See also our [roadmap] and [project board].
 4. If you are working on a PR related to a GitHub issue, _please state so!_ to protect yourself and others from doing duplicate work.
 
 [dev channel]: https://discord.com/channels/1092243196446249134/1095817829405704305
