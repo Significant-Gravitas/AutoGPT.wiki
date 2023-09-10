@@ -2,8 +2,8 @@ Welcome to the Auto-GPT project(s)! We appreciate your interest in contributing.
 This guide is intended to help (aspiring) contributors find their way, and to increase
 the net value of individual contributions.
 
-## Before you start
-Contributing to Auto-GPT is not just about writing code. We value and appreciate help in various areas. Here are some ways you can contribute:
+## For your consideration
+This Contribution Guide is not just about writing code. We value and appreciate help in various areas. Here are some ways you can contribute:
 
 * **Documentation**: Writing and maintaining user & developer documentation is crucial for the usability and accessibility of our projects.
 * **Research**: Researching new technologies and architectures, and figuring out how to leverage them in our projects keeps us innovative and competitive.
@@ -15,10 +15,13 @@ While code contributions are what drive the project forward most immediately, th
 ### Code of Conduct
 We expect any contributor to adhere to our [Code of Conduct](https://docs.agpt.co/code-of-conduct/). This way, we maintain a respectful and productive environment. Please familiarize yourself with the CoC if you're unsure what is considered appropriate behavior.
 
-### Quick Links
-* [📜 Auto-GPT Roadmap](https://github.com/orgs/Significant-Gravitas/projects/2)
-* [🧮 Auto-GPT Project Board](https://github.com/orgs/Significant-Gravitas/projects/1)
-* [🤖 Auto-GPT dev channel on Discord][dev channel]
+### Related Links 🔗
+* [**📜 Auto-GPT Roadmap**](https://github.com/orgs/Significant-Gravitas/projects/2):
+    here we keep track of the bigger picture in terms of development goals.
+* [**🧮 Auto-GPT Project Board**](https://github.com/orgs/Significant-Gravitas/projects/1):
+    serves as our collective to-do list and an overview of ongoing work.
+* [**🤖 Auto-GPT dev channel on Discord**][dev channel]:
+    the place to be if you want to get in touch with maintainers or fellow contributors.
 
 [dev channel]: https://discord.com/channels/1092243196446249134/1095817829405704305
 
