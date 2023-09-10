@@ -98,6 +98,8 @@ If you're ready to contribute code, do what you do best! Meanwhile, also make su
 4. If you are working on a PR related to a GitHub issue, _please state so!_ to protect yourself and others from doing duplicate work.
 
 [dev channel]: https://discord.com/channels/1092243196446249134/1095817829405704305
+[roadmap]: https://github.com/orgs/Significant-Gravitas/projects/2
+[project board]: https://github.com/orgs/Significant-Gravitas/projects/1
 
 ### Pre-development Checklist for non-small changes
 - [ ] Find the GitHub issue you want to address
