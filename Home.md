@@ -4,7 +4,7 @@
 ****This wiki is the team knowledgebase for the Auto-GPT organization / project / community maintainers.****
 
 NOTE: 
-- The user documentation for Auto-GPT itself can be found **[here](https://docs.agpt.co/)**. 
+- The user documentation for Auto-GPT itself can be found **[here](https://docs.agpt.co/autogpt)**. 
 - If you need help, please refer to the documentation, or visit us on [Discord](https://discord.gg/autogpt).
 
 

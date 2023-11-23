@@ -26,7 +26,7 @@ Handling pull requests and other types of contributions is not the sole responsi
 1. [ ] Prepare 🏗️
     1. [ ] Create release branch (`release-v0.x.x`)
     2. [ ] Create release pull request, with this checklist in the description
-    3. [ ] Resolve conflicts with `stable`
+    3. [ ] Resolve conflicts with `master`
     4. [ ] Identify doc changes needed, create tasks for this release or next, depending on severity 
     5. [ ] Test release branch
     6. [ ] Update version numbers
@@ -43,7 +43,7 @@ Handling pull requests and other types of contributions is not the sole responsi
     8. [ ] Update bulletin in the release branch 
     9. [ ] Create a pre-release for peer review. You need to publish it otherwise peers won't see it
 2. [ ] Publish 🚀
-    1. [ ] Merge release branch into `stable`
+    1. [ ] Merge release branch into `master`
     2. [ ] Tag & publish release v0.x.x
     3. [ ] Post announcement on Discord (@Ferg)
     4. [ ] Post announcement on Twitter (@Ferg)
@@ -53,7 +53,7 @@ Handling pull requests and other types of contributions is not the sole responsi
     8. [ ] Post video on YouTube (@ major releases)
     9. [ ] Blog post (@ major releases)
 3. [ ] Post-process 🎀
-    1. [ ] merge release branch into `master`
+    1. [ ] merge release branch into `development`
     2. [ ] close the release's milestone
     3. [ ] evaluate this release process
     4. [ ] set next release (scope + target date)
