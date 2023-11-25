@@ -63,8 +63,8 @@ This page contains solutions to common issues and errors, try to find your probl
 <details>
   <summary>python -m autogpt does not work:</summary>
   Use the following command in your Auto-GPT folder:<br>
-  <b>Mac:</b> ./run.sh <br>
-  <b>Windows:</b> .\run.bat<br>
+  <b>Mac:</b> ./autogpt.sh <br>
+  <b>Windows:</b> .\autogpt.bat<br>
 </details>
 
 <details>
