@@ -160,7 +160,7 @@ When your changes result in a prompting change, you must run the benchmark with 
 ## Contributing documentation 📖
 We have documentation in various places:
 - User docs and basic developer docs at [docs.agpt.co](https://docs.agpt.co)
-- Internal & contributor docs in our [Nexus (knowledge base)](https://github.com/Significant-Gravitas/Nexus/wiki)
+- Internal & contributor docs in our [wiki](../Home)
 - README.md and CONTRIBUTING.md in the [Auto-GPT repo](https://github.com/Significant-Gravitas/Auto-GPT)
 
 These docs should all work together to guide anyone interested in using or contributing to Auto-GPT. Writing good docs and maintaining them isn't easy though, and it is often forgotten when building new features, so heroes who want to contribute to our docs are very welcome! You can:

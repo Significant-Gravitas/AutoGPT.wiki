@@ -43,4 +43,4 @@ This might involve:
 If you're interested to operate as a maintainer, this is a great way to onboard -- to work with the maintainers and get the hang of how we do things -- we're still getting the hang of this ourselves).
 
 ## Catalyst Tools:
-You can find serveral tools for catalyzing and maintaining [here](https://github.com/Significant-Gravitas/Nexus/wiki/Maintaining#tooling)
+You can find serveral tools for catalyzing and maintaining [here](../Maintaining#tooling)

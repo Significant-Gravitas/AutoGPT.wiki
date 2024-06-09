@@ -21,7 +21,7 @@ There are several ways you might contribute. Currently the wiki documentation fo
 
 Auto-GPT would not be where it is without all of its 295+ contributors (anyone who has submitted a PR (pull request) that was merged into the codebase). Please note that we're still working through a backlog of PRs. If you would like us to prioritize a PR, please contact a team member on Discord.
 
-* **[Catalyst](https://github.com/Significant-Gravitas/Nexus/wiki/Catalyzing)**  
+* **[Catalyst](../Catalyzing)**  
 Catalysts are those keen to involve with the project in general (beyond a specific contribution). Catalyst operations include:
   - managing the stream of incoming issues / PRs on GitHub, performing initial scanning and filtering
   - facilitating information-flow
@@ -30,7 +30,7 @@ Catalysts are those keen to involve with the project in general (beyond a specif
       - keeping an eye on bug-reports and feedback
   - keeping Discord issues clean / organized, removing duplications
 
-* **[Maintainer](https://github.com/Significant-Gravitas/Nexus/wiki/Maintaining)**  
+* **[Maintainer](../Maintaining)**  
 Maintainers are concerned with the upkeep of the project: they are in charge of evolving the overall architecture of the project, guard the project scope, and gate-keep the codebase. As a part of this role, they provide final feedback on pull requests and merge those that are up to standards and in line with the project. 
 
 ## Operations
