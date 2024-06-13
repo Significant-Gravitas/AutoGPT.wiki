@@ -6,6 +6,13 @@
   </picture>
 </p>
 
+> # ⚠️ We are working on updating this wiki ⚠️
+> We are working back towards a more accessible and inclusive developer experience.
+> As long as this notice is here, beware that there may be things on this wiki
+> that still need updating.
+>
+> ~ Pwuts, 2024-06-13
+
 ### Start
 * [🏠 Wiki Homepage](Home)
 * [💬 Discord community](Discord)
