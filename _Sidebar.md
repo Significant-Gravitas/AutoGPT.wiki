@@ -7,7 +7,8 @@
 * [❓ FAQ](FAQ)
 
 #### Research & Development
-* [🎁 Contributing to Auto-GPT](Contributing)
+* [🎁 Contributing to AutoGPT](Contributing)
+  * [⌨️ Code guidelines](Contributing#code-guidelines)
   * [🔌 Plugins](Plugins)
   * [🧩 Challenges](Challenges)
   * [🛠️ Testing](Testing)
