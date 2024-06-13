@@ -1,10 +1,43 @@
+[![AutoGPT Discord](https://dcbadge.vercel.app/api/server/autogpt)][discord]
+
 ## 🎮 Using our Discord
 
-We use a [Discord server](https://discord.gg/autogpt) for our users and our dev-team.
+[➡️ **Join here!** ⬅️][discord]
 
-> NOTE: If you just created your Discord account, you'll need to wait a couple of hours before you can join the server. This is an anti-bot security measure. If you got banned due to this, it's an IP ban, so you'll also be banned on your original account. Contact our Discord admin Fergus#0042 if you're locked out and he'll sort you out.
+> **Note:**
+> If you just created your Discord account, you'll need to wait a couple of hours
+> before you can join the server. This is an anti-bot security measure.
+> If you got banned due to this, it's an IP ban, so you'll also be banned on your
+> original account.
+> Contact our community administrator **Bently (@bentlybro)** if you're locked out
+> and he'll sort you out.
 
-If you're in the guild and stuck, look down the users-list for a community-mod and chat with them.
+The public AutoGPT Discord guild serves multiple purposes:
+* Connecting users with fellow users, to exchange experiences and insights
+* Providing users with a direct help line if the documentation is of no help
+* Providing a communication channel for people who are actively contributing to the
+  project, accelerating coordination and development
+* Connecting users with developers, allowing them to get advanced technical support,
+  which also serves as useful feedback for the developers
+* Connecting developers with users; giving them insight into the target audience
+* Providing the development team with a testing/proving ground for new features
+
+[discord]: https://discord.gg/autogpt
+
+
+## Help
+
+If you have read the [user documentation] but still need help with setting up or using AutoGPT, we have two dedicated channels to assist you:
+* [# 💬 help](https://discord.com/channels/1092243196446249134/1092275629602394184),
+  where community members will try to help you with your issue.
+* [# 🤖 ask-agpt-docs](https://discord.com/channels/1092243196446249134/1171509685510209597),
+  where an AI assistant will answer your questions to the best of its ability based on
+  the [user documentation].
+
+Please don't post in the #dev- channels with questions about setting up or using the
+application. We do our best to be helpful, and reserve the right to remove off-topic posts.
+
+[user documentation]: https://docs.agpt.co
 
 
 ## Communication Guidelines
@@ -54,18 +87,3 @@ Do your best to figure out where to engage. And do not worry, we are trying to f
         This will make the thread appear under the channel, and you can see conversation in it!
 
 - If you want your DMs alongside channels-view, you can use the Desktop Discord client and WebUI together (or simply multiple WebUIs windows)
-
-
-## Help
-
-If you have read the [user documentation] but still need help with setting up or using AutoGPT, we have two dedicated channels to assist you:
-* [# 💬 help](https://discord.com/channels/1092243196446249134/1092275629602394184),
-  where community members will try to help you with your issue.
-* [# 🤖 ask-agpt-docs](https://discord.com/channels/1092243196446249134/1171509685510209597),
-  where an AI assistant will answer your questions to the best of its ability based on
-  the [user documentation].
-
-Please don't post in the #dev- channels with questions about setting up or using the
-application. We do our best to be helpful, and reserve the right to remove off-topic posts.
-
-[user documentation]: https://docs.agpt.co
