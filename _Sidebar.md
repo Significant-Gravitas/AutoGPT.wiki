@@ -1,6 +1,7 @@
 * [🐙 Home](Home)
 * [💬 Discord](Discord)
 * [👥 Team structure](Team-structure)
+* [🚀 Roadmap](https://github.com/Significant-Gravitas/AutoGPT/discussions/6971)
 
 #### Help
 * [🤖 Using AutoGPT](using-auto-gpt)
