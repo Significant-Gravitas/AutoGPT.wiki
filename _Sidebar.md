@@ -13,8 +13,6 @@
   * [🧩 Challenges](Challenges)
   * [🛠️ Testing](Testing)
 * [🧪 Catalyst guide](Catalyzing)
-  * [📨 Catalyst Suggestions](Catalyst-Suggestions)
-  * [📥 Catalyst Priorities](Catalyst-Priorities)
 * [🧙‍♂️ Maintainer guide](Maintaining)
 * [📥 Processing Contributions](Processing-Contributions)
 * [📚 Reading Group](Reading-Group)
