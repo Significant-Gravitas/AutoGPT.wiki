@@ -20,7 +20,7 @@ Handling pull requests and other types of contributions is not the sole responsi
 <details>
 <summary><strong>Checklist to copy to the release PR 📋</strong></summary>
 
-[Example usage: Release v0.4.0](https://github.com/Significant-Gravitas/Auto-GPT/pull/4539)
+[Example usage: Release v0.4.0](https://github.com/Significant-Gravitas/AutoGPT/pull/4539)
 
 ```markdown
 1. [ ] Prepare 🏗️
@@ -69,7 +69,7 @@ Handling pull requests and other types of contributions is not the sole responsi
 
 - 8-24 hours before release:
   - Compile Release Notes
-    - On [Releases](https://github.com/Significant-Gravitas/Auto-GPT/releases) page, `Draft New Release`
+    - On [Releases](https://github.com/Significant-Gravitas/AutoGPT/releases) page, `Draft New Release`
     - `Choose a tag`: (e.g.) `v0.3.1` and click `Create new tag: v0.3.1 on publish`
     - Click `Previous tag: auto` pulldown, and select the tag of the last release
         NOTE: Yes it's annoying the `auto` sometimes selects the wrong tag, so yes we have to do this!
@@ -136,7 +136,7 @@ GitHub has comprehensive tooling for collaborative projects, and WE ARE USING MO
     NOTE: Also TODO is add milestone to certain issues / PRs. Either make a decision yourself, or float it on Discord.
 
 
-- [Milestones](https://github.com/Significant-Gravitas/Auto-GPT/milestones)
+- [Milestones](https://github.com/Significant-Gravitas/AutoGPT/milestones)
     - Click the link to see current milestones.  
 
     - This is DIFFERENT from the [roadmap](https://github.com/orgs/Significant-Gravitas/projects/2)

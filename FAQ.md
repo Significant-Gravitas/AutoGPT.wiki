@@ -1,33 +1,33 @@
 ## This is the newly created Frequently Asked Questions page
 This page contains solutions to common issues and errors, try to find your problem here before posting on discord or filing an issue on github. If you have a solution to an issue not mentioned here, please post these in **[Common issues](https://discord.com/channels/1092243196446249134/1109907151419347044)** discord channel.
 
-> NOTE: For information on how to install or setup Auto-GPT refer to the **[docs](https://docs.agpt.co/autogpt)**
+> NOTE: For information on how to install or setup AutoGPT refer to the **[docs](https://docs.agpt.co/autogpt)**
 
 
 ## Common Questions:
 
 <details>
-  <summary>Where does Auto-GPT save the files it creates?</summary>
-  If you have not changed anything to the workspace variables, Auto-GPT saves its files to:<br><b>linux</b> : ..\Auto-GPT\auto_gpt_workspace<br><b>windows</b> : ..\Auto-GPT\auto_gpt_workspace<br><b>Mac</b> : ..\Auto-GPT\auto_gpt_workspace
+  <summary>Where does Auto-PT save the files it creates?</summary>
+  If you have not changed anything to the workspace variables, AutoGPT saves its files to:<br><b>linux</b> : ..\AutoGPT\auto_gpt_workspace<br><b>windows</b> : ..\AutoGPT\auto_gpt_workspace<br><b>Mac</b> : ..\AutoGPT\auto_gpt_workspace
 </details>
 
 <details>
-  <summary>How do I start Auto-GPT?</summary>
+  <summary>How do I start AutoGPT?</summary>
   A full description for this is given in the <a href="https://docs.agpt.co/autogpt/setup"><b>docs</b></a>
 </details>
 
 <details>
-  <summary>I have a paid chatGPT account, why does my Auto-GPT not work?</summary>
+  <summary>I have a paid chatGPT account, why does my AutoGPT not work?</summary>
   A paid openAI chatGPT account is not the same as an openAI API account. Go to <a href="https://platform.openai.com/"><b>OpenAI Platform</b></a> and make sure you have a valid billing method set</a>
 </details>
 
 <details>
-  <summary>I want to setup Auto-GPT, but I cannot find the dependencies</summary>
-  In the Auto-GPT main folder run the following command:<br><code>poetry install --without dev</code>.
+  <summary>I want to setup AutoGPT, but I cannot find the dependencies</summary>
+  In the AutoGPT main folder run the following command:<br><code>poetry install --without dev</code>.
 </details>
 
 <details>
-  <summary>I changed my <b>.env</b> file and saved it, but why does Auto-GPT still not work?</summary>
+  <summary>I changed my <b>.env</b> file and saved it, but why does AutoGPT still not work?</summary>
   Double check your<b>.env</b> file and make sure that the lines you are using do not contain a <b>#</b> and a 
   space at the beginning of the line. It should look like this :<br>
   #########<br>
@@ -44,12 +44,12 @@ This page contains solutions to common issues and errors, try to find your probl
 ## Common Issues:
 
 <details>
-  <summary>Auto-GPT does not see the file it created:</summary>
+  <summary>AutoGPT does not see the file it created:</summary>
   Enable the view file extensions option in your OS.
 </details>
 
 <details>
-  <summary>Why does the Auto-GPT say that I don't have my OpenAI key set?</summary>
+  <summary>Why does the AutoGPT say that I don't have my OpenAI key set?</summary>
   Please double check that you have set your OpenAI API Key correctly in the <b>.env</b> file, and not the 
   <b>.env.template</b> file. It should look similar to this:<br>
   ####<br>
@@ -62,19 +62,19 @@ This page contains solutions to common issues and errors, try to find your probl
 
 <details>
   <summary>python -m autogpt does not work:</summary>
-  Use the following command in your Auto-GPT folder:<br>
+  Use the following command in your AutoGPT folder:<br>
   <b>Mac:</b> ./autogpt.sh <br>
   <b>Windows:</b> .\autogpt.bat<br>
 </details>
 
 <details>
-  <summary>How do I update Auto-GPT using Docker?</summary>
+  <summary>How do I update AutoGPT using Docker?</summary>
   Use the command: "docker pull significantgravitas/auto-gpt:latest" in your container.
 </details>
 
 <details>
-  <summary>How do I update Auto-GPT using Git?</summary>
-  Use the command: "git pull origin master" in the main Auto-GPT folder.
+  <summary>How do I update AutoGPT using Git?</summary>
+  Use the command: "git pull origin master" in the main AutoGPT folder.
 </details>
 
 ## Common Error Messages:

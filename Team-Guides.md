@@ -9,7 +9,7 @@ You may not change this document without the approval of the core contributing t
 
 # Motivation and Morals
 
-## Why are we building Auto-GPT
+## Why are we building AutoGPT
 
 We build this to better the world. 
 

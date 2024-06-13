@@ -4,11 +4,11 @@ Current challenges can be found here: https://docs.agpt.co/challenges/introducti
 
 Interested?
 
-Join us in shaping the future of Auto-GPT by designing challenges that test its limits. Your input will be invaluable in guiding our progress and ensuring that we're on the right track.
+Join us in shaping the future of AutoGPT by designing challenges that test its limits. Your input will be invaluable in guiding our progress and ensuring that we're on the right track.
 
-> *Challenges are very powerful tools because they define the roadmap of Auto-GPT through test driven development. They are actionable and result oriented.*
+> *Challenges are very powerful tools because they define the roadmap of AutoGPT through test driven development. They are actionable and result oriented.*
 >
-> ~ MerwaneHamadi, Auto-GPT Maintainer
+> ~ MerwaneHamadi, AutoGPT Maintainer
 
 We're seeking individuals with a diverse skill set, including:
 
@@ -18,5 +18,5 @@ We're seeking individuals with a diverse skill set, including:
 
 - ⚙️ DevOps Skills: Experience with CI pipelines in GitHub and possibly Google Cloud Platform will be instrumental in streamlining our operations.
 
-Are you ready to play a pivotal role in Auto-GPT's journey?? Introduce yourself now in our [Discord](https://discord.com/channels/1092243196446249134/1092423060923101304) and become a Challenge Creator!
+Are you ready to play a pivotal role in AutoGPT's journey?? Introduce yourself now in our [Discord](https://discord.com/channels/1092243196446249134/1092423060923101304) and become a Challenge Creator!
 🚀

@@ -10,7 +10,7 @@ Generally catalysts have a good understanding of the project source code. The ma
 > you can still be super-useful helping with organization without code-level introspection.
 
 ## What do catalysts do?
-There's no clear black/white definition of what's involved here. Whatever catalyzes the stability / development / evolution of Auto-GPT.
+There's no clear black/white definition of what's involved here. Whatever catalyzes the stability / development / evolution of AutoGPT.
 
 This might involve:
 - keeping an eye on the #catalysts-chat on the Discord. Often a maintainer will ask for someone to take on a task
@@ -36,9 +36,9 @@ This might involve:
     - Helping to improve the doc
     - Whatever you can think of that helps the project. If you spot something we can do / improve, let us know!
 
-> *This project is about Autonomy. That's the **Auto** in Auto-GPT, __Autonomous agents__. If we ourselves move towards autonomy, we're using our energy best. Proactive / creative wins.*
+> *This project is about Autonomy. That's the **Auto** in AutoGPT, __Autonomous agents__. If we ourselves move towards autonomy, we're using our energy best. Proactive / creative wins.*
 > 
-> ~ Pi, Auto-GPT coordinator
+> ~ Pi, AutoGPT coordinator
 
 If you're interested to operate as a maintainer, this is a great way to onboard -- to work with the maintainers and get the hang of how we do things -- we're still getting the hang of this ourselves).
 

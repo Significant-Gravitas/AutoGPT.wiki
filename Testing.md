@@ -1,6 +1,6 @@
 ## Testing AutoGPT
 
-We appreciate your interest in testing Auto-GPT! Your contribution is very valuable and this way you can help us ensure we ship better software. Testing is available for all technical levels. You do not need to be a programmer. Any user of Auto-GPT can be a tester.  
+We appreciate your interest in testing AutoGPT! Your contribution is very valuable and this way you can help us ensure we ship better software. Testing is available for all technical levels. You do not need to be a programmer. Any user of AutoGPT can be a tester.  
 
 Below are some tips to get you started.
 
@@ -21,16 +21,16 @@ You'll receive updates and information relevant to your platform with the correc
 
 ## Testing a Pull Request
 
-Oftentimes, you're testing software that's not been released yet. You will want to be familiar with accessing the main version or the latest released version of the software to compare the before and after scenarios. For the main installation instructions, see here: https://github.com/Significant-Gravitas/Auto-GPT/blob/master/README.md
+Oftentimes, you're testing software that's not been released yet. You will want to be familiar with accessing the main version or the latest released version of the software to compare the before and after scenarios. For the main installation instructions, see here: https://github.com/Significant-Gravitas/AutoGPT/blob/master/README.md
 
-Once you know how to use the official version of Auto-GPT, testing is very similar - except that you're most likely downloading a pull request. 
+Once you know how to use the official version of AutoGPT, testing is very similar - except that you're most likely downloading a pull request. 
 
 How do you get this pull request? - well, it most likely will have been posted in the [Discord testing channel](https://discord.com/channels/1092243196446249134/1098217450425827468).
 
 Here's a simple guide on how to access a pull request and clone it to your computer:
 
 - Use a 👍 or ✅ to notify others that you're testing. This helps the poster know that someone's on it and also helps prevent too many people from testing the same thing.
-- Navigate to the repository's [main page on GitHub](https://github.com/Significant-Gravitas/Auto-GPT/).
+- Navigate to the repository's [main page on GitHub](https://github.com/Significant-Gravitas/AutoGPT/).
 - Instead of downloading the main version, Click on the "Pull requests" tab at the top.
 - Select the pull request you're interested in.
 - Under the "Code" dropdown, click the "Download ZIP" option.

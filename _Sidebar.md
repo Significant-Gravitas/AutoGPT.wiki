@@ -3,7 +3,7 @@
 * [👥 Team structure](Team-structure)
 
 #### Help
-* [🤖 Using Auto-GPT](using-auto-gpt)
+* [🤖 Using AutoGPT](using-auto-gpt)
 * [❓ FAQ](FAQ)
 
 #### Research & Development

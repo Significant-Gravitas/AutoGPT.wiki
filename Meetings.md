@@ -95,7 +95,7 @@ Tips:
   https://r.3v.fi/discord-timestamps/
 
 **Meeting online**
-* Auto-GPT guild on Discord &ndash;
+* AutoGPT guild on Discord &ndash;
   https://discord.gg/autogpt
 
 **Collaborative writing, note-taking/sharing**
