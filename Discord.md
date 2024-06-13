@@ -1,4 +1,4 @@
-## 🎮 Using our Discord 
+## 🎮 Using our Discord
 
 We use a [Discord server](https://discord.gg/autogpt) for our users and our dev-team.
 
@@ -11,10 +11,10 @@ If you're in the guild and stuck, look down the users-list for a community-mod a
 
 ***Discord*** is great for information that is more transient:
 - touching base and chatting with other users / devs
-- getting help / figuring out problems together
+- getting [help](#help) / figuring out problems together
 - discussing ideas
-- hanging out in the video-conference rooms
-- discussing even advanced dev topics
+- hanging out in the voice/video chat rooms
+- discussing development topics
 
 ***GitHub*** is great for more-persistent information.
 - filing a bug / feature-request issue (after you've used Discord to discuss)
@@ -26,14 +26,16 @@ Do your best to figure out where to engage. And do not worry, we are trying to f
 
 ## Discord Conventions & Tips
 
-- If you're contributing, please align your nick-in-this-server with your GitHub username, and put your timezone  
-    e.g. fooNickname -> fooNickname (myGitHubName GMT+3)  
-    UserSettings -> Profiles -> ServerProfiles  
+- If you're contributing, please align your nickname/handle on Discord with your
+  GitHub username, and include your timezone, e.g.:  
+  `fooNickname` -> `myGitHubName (GMT+3)`  
+  `fooNickName` -> `fooNickName / myGitHubName (GMT+3)`
 
-- Please put things in the most sensible place
-    If we all do this we are golden
+  You can change this in your Discord Settings -> Profiles -> Server Profiles.
 
-- Code-piece *(within a line)* use \` on either end of your code
+- Please put things in the most sensible place. If we all do this, we are golden.
+
+- Code-piece *(within a line of text)* use \` on either end of your code
 
 - Code-blocks *(multiline)* use \`\`\`python  
     then \`\`\` on a last seperate line to end the block  
@@ -52,3 +54,18 @@ Do your best to figure out where to engage. And do not worry, we are trying to f
         This will make the thread appear under the channel, and you can see conversation in it!
 
 - If you want your DMs alongside channels-view, you can use the Desktop Discord client and WebUI together (or simply multiple WebUIs windows)
+
+
+## Help
+
+If you have read the [user documentation] but still need help with setting up or using AutoGPT, we have two dedicated channels to assist you:
+* [# 💬 help](https://discord.com/channels/1092243196446249134/1092275629602394184),
+  where community members will try to help you with your issue.
+* [# 🤖 ask-agpt-docs](https://discord.com/channels/1092243196446249134/1171509685510209597),
+  where an AI assistant will answer your questions to the best of its ability based on
+  the [user documentation].
+
+Please don't post in the #dev- channels with questions about setting up or using the
+application. We do our best to be helpful, and reserve the right to remove off-topic posts.
+
+[user documentation]: https://docs.agpt.co
