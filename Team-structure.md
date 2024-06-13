@@ -1,43 +1,73 @@
 ## Ethos
 
-We work to foster an environment that empowers individuals to manifest. Whatever structure we create is in service of this goal. 
+We work to foster an environment that empowers individuals to build great things, both
+within and outside the project. Whatever structure we create is in service of this goal.
 
-We are innovating a modern async workflow. The [GitLab Way](https://levelup.gitlab.com/learn/course/teamops/) does a great job of formalizing this. If you're keen to operate effectively within our ecosystem, do consider taking a couple of hours to blitz this micro-course. You'll find it boils down to common sense, but common sense is a rare and precious quality!
+We make this work through a modern async workflow. The [GitLab Way] does a great job of
+formalizing this. If you're keen to operate effectively within our ecosystem,
+do consider taking a couple of hours to blitz this micro-course. You'll find it
+boils down to common sense, but common sense is a rare and precious quality!
 
-If you see something misaligned, or find your desire to manifest blocked, please act! We're constantly changing up, growing and evolving, and welcome improvements! (That goes for this wiki too!)
+If you see something misaligned, or find your desire to build blocked, please speak up!
+We're constantly changing up, growing and evolving, and welcome improvements!
+(That goes for this wiki too!)
+
+[GitLab Way]: https://levelup.gitlab.com/learn/course/teamops/
 
 
-## Looking to involve?
+## Development roles
 
-We welcome involvement at all levels, from chatting on Discord, through submitting discussions/issues/PRs, through working in the team to catalyze development, all the way to maintaining and evolving the project.
-
-
-
-## Development
 The AutoGPT development team uses the following roles:
 
-* **[Contributor](https://github.com/Significant-Gravitas/AutoGPT/graphs/contributors)**  
-  There are several ways you might contribute. Currently the wiki documentation focuses on submitting a PR. (TODO: fix this to incorporate challenges, plugin-dev, what else?)
-
-  AutoGPT would not be where it is without all of its 700+ contributors (anyone who has submitted a PR (pull request) that was merged into the codebase). Please note that we're still working through a backlog of PRs. If you would like us to prioritize a PR, please contact a team member on Discord.
+* **[Contributor](./Contributing)**  
+  AutoGPT would not be where it is without all of its [700+ contributors][contributors]:
+  people who have submitted pull requests that were accepted & merged.
+  Contributor status doesn't require a time commitment or come with special permissions
+  on the repository, but it is a badge of appreciation and an open door for
+  future contribution/collaboration.
 
 * **[Catalyst](./Catalyzing)**  
-  Catalysts are those keen to involve with the project in general (beyond a specific contribution). Catalyst operations include:
-    - managing the stream of incoming issues / PRs on GitHub, performing initial scanning and filtering
-    - facilitating information-flow
-      - communicating with PR authors and team on GitHub and Discord
-      - making sure pressing issues are picked up
-        - keeping an eye on bug-reports and feedback
-    - keeping Discord issues clean / organized, removing duplications
+  Catalysts are contributors who have shown consistent enthusiasm and commitment to the
+  project. They are trusted with greasing the machine that is our community and
+  open-source project, and some have [triage permissions][GitHub/roles] on the repo.
+
+  Examples of tasks that Catalysts are in a good position to do:
+  - Managing the stream of incoming issues / PRs on GitHub,
+    performing initial scanning and filtering
+  - Keeping GitHub issues clean / organized, removing duplications
+  - Identifying and cross-linking or grouping related issues
+  - Facilitating information flow
+    - Communicating with PR authors and team on GitHub and Discord
+    - Making sure pressing issues are picked up
+    - Keeping an eye on bug reports and feedback
 
 * **[Maintainer](./Maintaining)**  
-  Maintainers are concerned with the upkeep of the project: they are in charge of evolving the overall architecture of the project, guard the project scope, and gate-keep the codebase. As a part of this role, they provide final feedback on pull requests and merge those that are up to standards and in line with the project. 
+  Maintainers are responsible for the upkeep and [direction][roadmap] of the project:
+  they are in charge of evolving the overall architecture,
+  and they define and guard the project scope and gate-keep the codebase.
+  As such, they provide final feedback on pull requests and merge those that are
+  up to standards and in line with the project's goals. Maintainers are the only people
+  with write permissions on the repo.
 
-## Operations
-A number of Maintainers and Lead Catalysts also work on the way we organize ourselves with roles, departments, workflows and information streams.
+  Most of the current maintainers are employees of the [company] that was spawned from
+  this open-source project in 2023Q3.
+
+[contributors]: https://github.com/Significant-Gravitas/AutoGPT/graphs/contributors
+[GitHub/roles]: https://docs.github.com/en/organizations/managing-user-access-to-your-organizations-repositories/managing-repository-roles/repository-roles-for-an-organization
+[roadmap]: https://github.com/Significant-Gravitas/AutoGPT/discussions/6971
+[company]: #company
 
 
-## PR / Communications
-We have some people working on public relations and transparency.
+## Company
 
-*TODO: update when this department figures its initial structure and workflows out*
+In Q3 of 2023, a start-up company was created to give the open-source AutoGPT project a
+VC-funded backbone, securing the future of the project and boosting its chances of
+making the vision of AutoGPT a reality.
+
+The company hired most of the maintainers from the open-source project, and started
+looking for a product-market fit while continuing work on the open-source project.
+
+Today, the company and the project can't be seen separately. The company uses its
+resources to build the open-source project's original vision for the future
+of Agentic AI systems, and the company's plans to build that future continue to revolve
+around the open-source project.
