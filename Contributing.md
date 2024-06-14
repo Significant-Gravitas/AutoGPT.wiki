@@ -21,7 +21,7 @@ of the project in a meaningful way.
    - [Code guidelines](#code-guidelines)
    - [Prompts, Performance & Benchmarking](#prompts-performance--benchmarking)
 
-2. [Improving Documentation 📖](#contributing-documentation-)
+2. [Improving Documentation 📖](#improving-documentation-)
    &ndash; Writing and maintaining user & developer documentation is crucial
    for the usability and accessibility of our projects.
 
