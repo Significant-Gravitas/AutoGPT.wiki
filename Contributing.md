@@ -66,6 +66,7 @@ If you're ready to contribute code, do what you do best! Meanwhile, also make su
 1. Maintainers have limited time. Please be considerate of this.
     * Do not ask them for programming help. They are busy enough debugging their own code. ;-)
     * Please don't make more non-trivial changes than needed. This makes PRs harder to review.
+    * Don't submit non-functional PRs (e.g. typo fixes, fixes for non-issues) under 10 lines in size.
 2. Pull requests must have a description stating *what* they change and *why*, or they will not be looked at.
 3. Big, complicated, or architectural changes should be checked with a Maintainer *first*. Just ping them with your idea in the [dev channel], or make sure it is in line with a roadmapped/approved issue or proposal.
    See also our [roadmap] and [project board].
@@ -141,7 +142,8 @@ Typing guidelines:
 * Class attributes should always be typed, either directly by declaring them on the
   class, or indirectly by assigning a typed value to them in `__init__` or a method.
 * TypeVar `T` is always an unbounded type variable. For bounded type variables, use a
-  different letter (combination).
+  different letter (combination), preferably an acronym of the bounding type.
+  Example: `ST = TypeVar("ST", bound=SomeType)`
 * Minimize use of `# type: ignore`. If you have information about a variable that the
   type checker can't infer, `cast` or `assert` is preferred.
 * If you put a `# type: ignore` somewhere because of a bug/limitation in the type
@@ -192,8 +194,11 @@ integration tests.
 When writing new tests, do this using `pytest` rather than `unittest`-style.
 For instructions on running tests, see [Running tests](https://docs.agpt.co/testing/).
 
-For tests involving calls to the OpenAI API, we use `VCRpy` to cache requests and
-responses in cassettes. When modifying prompts, update the cassettes accordingly.
+Unit tests should be placed in the same directory as the thing they are testing:
+e.g. unit tests for `some/dir/agent.py` should be in `some/dir/agent_test.py`.
+
+For tests involving calls to paid APIs, we use [`pytest-recording`] to cache requests
+and responses in cassettes. When modifying prompts, update the cassettes accordingly.
 
 - No prompt change: No API tokens are consumed.
 - Prompt change without a matching cached request: Add an API key to `.env`, and the tests will make a real API call.
@@ -201,6 +206,8 @@ responses in cassettes. When modifying prompts, update the cassettes accordingly
 In our CI pipeline, Pytest uses cassettes, and an API key is only available for CI runs
 on branches in the main repo.
 <!-- TODO: fix CI with prompt changes for forks -->
+
+[`pytest-recording`]: https://github.com/kiwicom/pytest-recording
 
 #### Refactoring
 Refactoring is not a problem, as long as it stays within the scope of the changes
