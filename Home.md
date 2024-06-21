@@ -19,6 +19,8 @@ as we continuously improve its functionality and architecture with the future in
 We have also abstracted most of the library code that powers AutoGPT into the Forge SDK,
 a toolkit for anyone who wants to build LLM-based AI systems, agentic or not.
 
+For more information about the AutoGPT company, see the [Team structure](Team-structure#company) page.
+
 
 ## 👁️ Our Vision
 
