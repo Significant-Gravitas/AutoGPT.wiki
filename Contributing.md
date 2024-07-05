@@ -258,6 +258,15 @@ Top-level scopes:
 The commit message as a whole should give a good overview of the changes made. The
 same applies to pull request descriptions.
 
+#### Merge Commit Messages
+By default, GitHub adds a list of all the PR's commits and their respective messages to the merge commit message.
+This often isn't a great representation of the changes made, e.g. when changes were reverted or changed again
+while iterating on the pull request.
+
+To ensure our commit history is transparent:
+1. Keep a compiled list of changes in the PR description
+2. On merge, copy this list to the merge commit message
+
 [Conventional Commits]: https://www.conventionalcommits.org/en/
 [docs.agpt.co]: https://docs.agpt.co
 
