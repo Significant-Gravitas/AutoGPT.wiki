@@ -252,6 +252,7 @@ Top-level scopes:
 * `frontend` &ndash; the Agent Protocol front-end, located in `frontend/`
 * `benchmark` &ndash; the AGBenchmark subproject, located in `benchmark/`
 * `autogpt_server` &ndash; the AutoGPT Server subproject, located in `rnd/autogpt_server/`
+* `autogpt_builder` &ndash; the AutoGPT Builder front-end (for the `autogpt_server`), located in `rnd/autogpt_builder/`
 * `docs` &ndash; the user documentation [website][docs.agpt.co], located in `docs/`
 
 The commit message as a whole should give a good overview of the changes made. The
