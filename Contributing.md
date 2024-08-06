@@ -295,7 +295,7 @@ something breaks because of it, you risk having your bypass privileges revoked.
 ## Improving documentation 📖
 We have documentation in various places:
 - User docs and basic developer docs at [docs.agpt.co](https://docs.agpt.co)
-- Internal & contributor docs in this [wiki](..)
+- Internal & contributor docs in this [wiki](https://github.com/Significant-Gravitas/AutoGPT/wiki)
 - README.md and CONTRIBUTING.md in the [AutoGPT repo](https://github.com/Significant-Gravitas/AutoGPT)
 
 These docs should all work together to guide anyone interested in using or contributing to AutoGPT. Writing good docs and maintaining them isn't easy though, and it is often forgotten when building new features, so heroes who want to contribute to our docs are very welcome! You can:
