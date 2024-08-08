@@ -302,6 +302,9 @@ These docs should all work together to guide anyone interested in using or contr
 - **Edit documentation**: Review and enhance existing documentation for clarity and accuracy.
 - **Create new docs**: If you identify gaps or missing information, consider adding new documentation to address these areas.
 
+Keep in mind our [House Rules](#house-rules) specifically:
+Don't submit non-functional PRs (e.g. typo fixes, fixes for non-issues) under 10 lines in size.
+
 
 ## Managing issues and PRs 🕵🏼
 You can help us a lot to manage our workload for processing contributions by filtering, improving, and prioritizing issues and pull requests. At scale, this is the most time-consuming part of work on OSS projects.
